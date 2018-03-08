@@ -1,5 +1,4 @@
 # vHLLE
-[Analyzing the output](Particlization-hypersurface-output)
  This package contains source code of vHLLE.
  To get familiar with the code please use 'cpc_final' branch.
  
