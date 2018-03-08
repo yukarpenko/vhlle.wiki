@@ -122,7 +122,6 @@ params/3DCPC
 -----
 `.....`
 `step= 0  dtau= 0.05`
-
 `calcTotals: E =        1402.31  Efull =        1402.33`
            `Px =              0      S =        6869.23`
 `.....`
