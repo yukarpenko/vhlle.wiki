@@ -23,7 +23,7 @@ pull it from the [smash-vhlle-hybrid repository](https://github.com/smash-transp
 `mkdir build && cd build` \
 `cmake .. -DSMASH_PATH=$HOME/codes/smash/build -DVHLLE_PATH=$HOME/codes/vhlle -DVHLLE_PARAMS_PATH=$HOME/codes/vhlle_params/ -DSAMPLER_PATH=$HOME/codes/smash-hadron-sampler/build` \
 After that, one should be able to run the individual stages of SMASH-vHLLE-hybrid as follows:
-`make AuAu_8.8_IC \
-make AuAu_8.8_hydro \
-make AuAu_8.8_sampler \
-make AuAu_8.8_afterburner` \
+`make AuAu_8.8_IC` \
+`make AuAu_8.8_hydro` \
+`make AuAu_8.8_sampler` \
+`make AuAu_8.8_afterburner`
