@@ -9,8 +9,11 @@ It is assumed that all the codes are pulled from their respective repositories s
   `mkdir build && cd build` \
   `cmake .. -DPythia_CONFIG_EXECUTABLE=../../pythia8303/bin/pythia8-config -DCMAKE_PREFIX_PATH=../../eigen-3.3.7`
 
+## SMASH-hadron-sampler
+Pull it from the [smash-hadron-sampler repository](https://github.com/smash-transport/smash-hadron-sampler) and follow the build instructions.
+
 ## SMASH-vHLLE-hybrid
-After install:
+pull it from the [smash-vhlle-hybrid repository](https://github.com/smash-transport/smash-vhlle-hybrid). Then cd into `smash-vhlle-hybrid` subdir and run \
 `git checkout schaefer/update_to_python3`
 ...
 `mkdir build && cd build`
