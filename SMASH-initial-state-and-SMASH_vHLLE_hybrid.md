@@ -3,7 +3,7 @@ It is assumed that all the codes are pulled from their respective repositories s
 ![code directories layout](https://github.com/yukarpenko/vhlle_wiki_images/blob/main/Screenshot_20210729_101235.png)
 
 ## SMASH installation
-* PYTHIA 8.303: download, unpack, run `./configure` `make -jN`
+* PYTHIA 8.303: download, unpack, run `./configure` `make -jN` where N is number of threads to use, e.g. `make -j8`
 * download, unpack and compile Eigen
 * to build SMASH: pull it from SMASH repository, cd into smash sub-directory, then run \
   `mkdir build && cd build` \
