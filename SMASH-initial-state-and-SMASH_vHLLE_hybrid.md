@@ -3,8 +3,8 @@ It is assumed that all the codes are pulled from their respective repositories s
 ![code directories layout](https://github.com/yukarpenko/vhlle_wiki_images/blob/main/codes-layout.png)
 
 ## vHLLE and parameters
-* Pull Anna Schafer's fork of vHLLE from [her repository](https://github.com/akschaefer/vhlle) \
-Make sure the branch is `smash_hybrid`. Compile the code.
+* Pull Anna Schafer's branch of vHLLE from [the repository](https://github.com/yukarpenko/vhlle/tree/schaefer/smash_interface) \
+Make sure to checkout to the branch `schaefer/smash_interface`. Compile the code.
 * Pull vHLLE parameters from [this repository](https://github.com/yukarpenko/vhlle_params).
 
 ## SMASH installation
