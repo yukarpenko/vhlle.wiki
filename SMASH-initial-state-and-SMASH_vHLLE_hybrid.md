@@ -41,3 +41,8 @@ __Hydro:__
 
 __Hadron sampling:__
 `./sampler events 1 /home/yura/codes/smash-vhlle-hybrid/build/Hybrid_Results/AuAu_8.8/1/Sampler/sampler_config`
+
+## Averaged initial state from SMASH
+To run the hybrid with averaged initial state from SMASH, one should simply open the corresponding initial-state SMASH config file, e.g.: \
+`smash-vhlle-hybrid/configs/smash_initial_conditions_AuAu.yaml` \
+and change `Nevents` setting from 1 to a sufficiently large number, e.g. 100.
