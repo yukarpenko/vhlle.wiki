@@ -37,7 +37,6 @@ __SMASH IS:__
 
 __Hydro:__
 `./hlle_visc /home/yura/codes/smash-vhlle-hybrid/build/Hybrid_Results/AuAu_8.8/1/Hydro/vhlle_config`
-* `nz` has to be reduced, otherwise RAM footprint is too big
 
 __Hadron sampling:__
 `./sampler events 1 /home/yura/codes/smash-vhlle-hybrid/build/Hybrid_Results/AuAu_8.8/1/Sampler/sampler_config`
