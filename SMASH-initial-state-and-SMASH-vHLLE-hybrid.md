@@ -5,6 +5,6 @@ It is assumed that all the codes are pulled from their respective repositories s
 ## SMASH installation
 * PYTHIA 8.303: download, unpack, run `./configure` `make -jN`
 * download, unpack and compile Eigen
-* to build SMASH: pull it from SMASH repository, then run \
+* to build SMASH: pull it from SMASH repository, cd into smash sub-directory, then run \
   `mkdir build && cd build` \
   `cmake .. -DPythia_CONFIG_EXECUTABLE=../../pythia8303/bin/pythia8-config -DCMAKE_PREFIX_PATH=../../eigen-3.3.7`
