@@ -14,7 +14,6 @@ Pull it from the [smash-hadron-sampler repository](https://github.com/smash-tran
 
 ## SMASH-vHLLE-hybrid
 pull it from the [smash-vhlle-hybrid repository](https://github.com/smash-transport/smash-vhlle-hybrid). Then cd into `smash-vhlle-hybrid` subdir and run \
-`git checkout schaefer/update_to_python3`
-...
-`mkdir build && cd build`
+`git checkout schaefer/update_to_python3` \
+`mkdir build && cd build` \
 `cmake .. -DSMASH_PATH=$HOME/codes/smash/build -DVHLLE_PATH=$HOME/codes/vhlle -DVHLLE_PARAMS_PATH=$HOME/codes/vhlle_params/ -DSAMPLER_PATH=$HOME/codes/smash-hadron-sampler/build`
