@@ -18,7 +18,8 @@ Make sure the branch is `smash_hybrid`. Compile the code.
 Pull it from the [smash-hadron-sampler repository](https://github.com/smash-transport/smash-hadron-sampler) and follow the build instructions.
 
 ## SMASH-vHLLE-hybrid
-pull it from the [smash-vhlle-hybrid repository](https://github.com/smash-transport/smash-vhlle-hybrid). Then cd into `smash-vhlle-hybrid` subdir and run \
+!! The instruction below works when the default python interpreter is python3.\\
+Pull the hybrid from [smash-vhlle-hybrid repository](https://github.com/smash-transport/smash-vhlle-hybrid). Then cd into `smash-vhlle-hybrid` subdir and run \
 `git checkout schaefer/update_to_python3` \
 `mkdir build && cd build` \
 `cmake .. -DSMASH_PATH=$HOME/codes/smash/build -DVHLLE_PATH=$HOME/codes/vhlle -DVHLLE_PARAMS_PATH=$HOME/codes/vhlle_params/ -DSAMPLER_PATH=$HOME/codes/smash-hadron-sampler/build` \
