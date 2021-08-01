@@ -18,7 +18,7 @@ Make sure to checkout to the branch `schaefer/smash_interface`. Compile the code
 Pull it from the [smash-hadron-sampler repository](https://github.com/smash-transport/smash-hadron-sampler) and follow the build instructions.
 
 ## SMASH-vHLLE-hybrid
-!! The instruction below works when the default python interpreter is python3.\\
+!! The instruction below works when the default python interpreter is python3. \
 Pull the hybrid from [smash-vhlle-hybrid repository](https://github.com/smash-transport/smash-vhlle-hybrid). Then cd into `smash-vhlle-hybrid` subdir and run \
 `git checkout schaefer/update_to_python3` \
 `mkdir build && cd build` \
