@@ -29,7 +29,7 @@ After that, one should be able to run the individual stages of SMASH-vHLLE-hybri
 `make AuAu_8.8_sampler` \
 `make AuAu_8.8_afterburner` \
 The default configuration file for vHLLE sets up a rather large hydrodynamic grid which may exceed available RAM on some machines -> vHLLE execution will be aborted. To circumvent that, reduce the `nz` parameter from 201 to 101 in: \
-`codes/smash-vhlle-hybrid/build/Hybrid_Results/AuAu_8.8/1/Hydro/vhlle_config`
+`codes/smash-vhlle-hybrid/configs/vhlle_hydro`
 
 ## Running SMASH-vHLLE-hybrid **not** using CMake
 It is possible to run the individual stages of the hybrid "manually" (not using GNU make), by running the following commands: \
