@@ -4,7 +4,7 @@ It is assumed that all the codes are pulled from their respective repositories s
 
 ## vHLLE and parameters
 * Pull Anna Schafer's branch of vHLLE from [the repository](https://github.com/yukarpenko/vhlle/tree/schaefer/smash_interface) \
-Make sure to checkout to the branch `schaefer/smash_interface`. Compile the code.
+Make sure to checkout to the branch `schaefer/smash_interface`. Compile the code using `make`.
 * Pull vHLLE parameters from [this repository](https://github.com/yukarpenko/vhlle_params).
 
 ## SMASH installation
