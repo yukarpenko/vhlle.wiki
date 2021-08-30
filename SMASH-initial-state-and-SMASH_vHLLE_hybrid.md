@@ -34,13 +34,13 @@ The default configuration file for vHLLE sets up a rather large hydrodynamic gri
 ## Running SMASH-vHLLE-hybrid **not** using CMake
 It is possible to run the individual stages of the hybrid "manually" (not using GNU make), by running the following commands: \
 __SMASH IS:__
-`./smash -o /home/yura/codes/smash-vhlle-hybrid/build/Hybrid_Results/AuAu_8.8/1/IC -i /home/yura/codes/smash-vhlle-hybrid/configs/smash_initial_conditions_AuAu.yaml -c Modi:\ {Collider:\ {Sqrtsnn:\ 8.8}} -f`
+`./smash -o $HOME/codes/smash-vhlle-hybrid/build/Hybrid_Results/AuAu_8.8/1/IC -i /home/yura/codes/smash-vhlle-hybrid/configs/smash_initial_conditions_AuAu.yaml -c Modi:\ {Collider:\ {Sqrtsnn:\ 8.8}} -f`
 
 __Hydro:__
-`./hlle_visc /home/yura/codes/smash-vhlle-hybrid/build/Hybrid_Results/AuAu_8.8/1/Hydro/vhlle_config`
+`./hlle_visc $HOME/codes/smash-vhlle-hybrid/build/Hybrid_Results/AuAu_8.8/1/Hydro/vhlle_config`
 
 __Hadron sampling:__
-`./sampler events 1 /home/yura/codes/smash-vhlle-hybrid/build/Hybrid_Results/AuAu_8.8/1/Sampler/sampler_config`
+`./sampler events 1 $HOME/codes/smash-vhlle-hybrid/build/Hybrid_Results/AuAu_8.8/1/Sampler/sampler_config`
 
 ## Averaged initial state from SMASH
 To run the hybrid with averaged initial state from SMASH, one should simply open the corresponding initial-state SMASH config file, e.g.: \
