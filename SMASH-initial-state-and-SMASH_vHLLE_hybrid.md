@@ -32,7 +32,7 @@ The default configuration file for vHLLE sets up a rather large hydrodynamic gri
 `codes/smash-vhlle-hybrid/configs/vhlle_hydro`
 
 ## Running SMASH-vHLLE-hybrid **not** using CMake
-It is possible to run the individual stages of the hybrid "manually" (not using GNU make), by running the following commands: \
+It is possible to execute the individual stages of the hybrid directly (not using GNU make), by running the following commands: \
 __SMASH IS:__
 `./smash -o $HOME/codes/smash-vhlle-hybrid/build/Hybrid_Results/AuAu_8.8/1/IC -i /home/yura/codes/smash-vhlle-hybrid/configs/smash_initial_conditions_AuAu.yaml -c Modi:\ {Collider:\ {Sqrtsnn:\ 8.8}} -f`
 
