@@ -1,6 +1,22 @@
 # vHLLE
- This repository contains source code of vHLLE.
- To get familiar with the code please use 'cpc_final' branch.
+This repository contains the source code of vHLLE.
+ 
+The following branches may be particularly useful:
++ cpc_final branch corresponds to the code published in Comput. Phys. Commun.
+  This branch is more useful to get familiarized with the structure of the code
+  and reproduce the published test results.
++ stable_ebe branch (RECOMMENDED) contains the most recent, feature-rich code
+  used for the actual event-by-event simulations, and includes:
+  - different initial state modules (classes)
+  - Cornelius module to reconstruct the elements of particlization hypersurface
+    (please cite P. Huovinen, H. Petersen, Eur. Phys. J. A (2012) 48: 171,
+     https://doi.org/10.1140/epja/i2012-12171-9  when using this branch)
+  - improved scheme for ideal-viscous splitting
+  - cross terms for shear/bulk viscosity according to
+    J. Bernhard et al, Phys.Rev. C 94, 024907, G.S. Denicol et al, Phys.Rev. C 90, 024912
+    See cross_terms branch for more details
+  - dynamic grid resize for CPU time-saving simulation
+  - and many more improvements.
  
  The description below applies for the 'cpc_final' branch of the code.
  
