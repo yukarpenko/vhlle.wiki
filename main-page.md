@@ -1,5 +1,5 @@
 # vHLLE
- This package contains source code of vHLLE.
+ This repository contains source code of vHLLE.
  To get familiar with the code please use 'cpc_final' branch.
  
  The description below applies for the 'cpc_final' branch of the code.
