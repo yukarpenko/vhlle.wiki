@@ -42,6 +42,10 @@ __Hydro:__
 __Hadron sampling:__
 `./sampler events 1 $HOME/codes/smash-vhlle-hybrid/build/Hybrid_Results/AuAu_8.8/1/Sampler/sampler_config`
 
+__Final-state hadronic cascade (SMASH):__
+`./smash -i $HOME/codes/smash-vhlle-hybrid/configs/smash_afterburner.yaml -c Modi:\ {\ List:\ {\ File_Directory:\ $HOME/codes/smash-vhlle-hybrid/build/Hybrid_Results/AuAu_8.8/1/Sampler}\ } -c General:\ {\ Nevents:\ 1000\ } -o $HOME/codes/smash-vhlle-hybrid/build/Hybrid_Results/AuAu_8.8/1/Afterburner`
+which generates 1000 final-state hadronic events based on the same list of sampled hadrons from the previous step.
+
 ## Averaged initial state from SMASH
 To run the hybrid with averaged initial state from SMASH, one should simply open the corresponding initial-state SMASH config file, e.g.: \
 `smash-vhlle-hybrid/configs/smash_initial_conditions_AuAu.yaml` \
