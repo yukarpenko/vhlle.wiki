@@ -15,7 +15,12 @@ Make sure to checkout to the branch `schaefer/smash_interface`. Compile the code
   `cmake .. -DPythia_CONFIG_EXECUTABLE=../../pythia8303/bin/pythia8-config -DCMAKE_PREFIX_PATH=../../eigen-3.3.7`
 
 ## SMASH-hadron-sampler
-Pull it from the [smash-hadron-sampler repository](https://github.com/smash-transport/smash-hadron-sampler) and follow the build instructions.
+* Pull it from the [smash-hadron-sampler repository](https://github.com/smash-transport/smash-hadron-sampler)
+* to build smash-hadron-sampler run: \
+  `cd smash-hadron-sampler` \
+  `mkdir build && cd build`
+  `cmake .. -DCMAKE_PREFIX_PATH=../../eigen-3.3.7/ -DPythia_CONFIG_EXECUTABLE=../../pythia8303/bin/pythia8-config` \
+  `make`
 
 ## SMASH-vHLLE-hybrid
 !! The instruction below works when the default python interpreter is python3. \
