@@ -18,6 +18,7 @@ Make sure to checkout to the branch `schaefer/smash_interface`. Compile the code
 ## SMASH-hadron-sampler
 * Pull it from the [smash-hadron-sampler repository](https://github.com/smash-transport/smash-hadron-sampler)
 * to build smash-hadron-sampler run: \
+  `export SMASH_DIR=[...]/smash`
   `cd smash-hadron-sampler` \
   `cp -r ../smash/cmake ./` \
   `mkdir build && cd build`
