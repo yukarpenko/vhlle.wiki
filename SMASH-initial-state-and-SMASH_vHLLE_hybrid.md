@@ -19,6 +19,7 @@ Make sure to checkout to the branch `schaefer/smash_interface`. Compile the code
 * Pull it from the [smash-hadron-sampler repository](https://github.com/smash-transport/smash-hadron-sampler)
 * to build smash-hadron-sampler run: \
   `cd smash-hadron-sampler` \
+  `cp -r ../smash/cmake ./` \
   `mkdir build && cd build`
   `cmake .. -DCMAKE_INSTALL_PREFIX=../../eigen-3.3.7/ -DPythia_CONFIG_EXECUTABLE=../../pythia8303/bin/pythia8-config` \
   `make`
