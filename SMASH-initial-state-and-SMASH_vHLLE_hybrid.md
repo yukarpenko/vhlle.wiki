@@ -20,7 +20,7 @@ Make sure to checkout to the branch `schaefer/smash_interface`. Compile the code
 * to build smash-hadron-sampler run: \
   `cd smash-hadron-sampler` \
   `mkdir build && cd build`
-  `cmake .. -DCMAKE_PREFIX_PATH=../../eigen-3.3.7/ -DPythia_CONFIG_EXECUTABLE=../../pythia8303/bin/pythia8-config` \
+  `cmake .. -DCMAKE_INSTALL_PREFIX=../../eigen-3.3.7/ -DPythia_CONFIG_EXECUTABLE=../../pythia8303/bin/pythia8-config` \
   `make`
 
 ## SMASH-vHLLE-hybrid
