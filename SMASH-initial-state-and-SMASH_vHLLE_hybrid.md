@@ -60,4 +60,4 @@ To run the hybrid with averaged initial state from SMASH, one should simply open
 and change `Nevents` setting from 1 to a sufficiently large number, e.g. 100.
 
 ## (Averaged) initial state from TrENTo
-Clone a fork of TrENTo code from: `git clone git@github.com:jakubcimerman/trento.git` , compile and run it to produce the initial state tables:
+Clone a fork of TrENTo code from: `git clone git@github.com:jakubcimerman/trento.git` , compile and run it to produce the initial state tables: `./trento --output events`. As a result, `events` subdirectory will contain the output profiles in a plain-text format.
