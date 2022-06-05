@@ -18,6 +18,7 @@ Make sure to checkout to the branch `schaefer/smash_interface`. Compile the code
 
 ## SMASH-hadron-sampler
 * Pull it from the [smash-hadron-sampler repository](https://github.com/smash-transport/smash-hadron-sampler)
+* make sure `libyaml-cpp-dev` package is installed (Ubuntu). Otherwise CMake does not find `yaml` and complains that SMASH is not found.
 * to build smash-hadron-sampler run: \
   `export SMASH_DIR=[...]/smash` \
   `cd smash-hadron-sampler` \
