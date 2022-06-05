@@ -9,9 +9,10 @@ Make sure to checkout to the branch `schaefer/smash_interface`. Compile the code
 * Pull vHLLE parameters from [this repository](https://github.com/yukarpenko/vhlle_params).
 
 ## SMASH installation
-* PYTHIA 8.303: download, unpack, run `./configure` `make -jN` where N is number of threads to use, e.g. `make -j8`
+* PYTHIA 8.303 (**this exact version**): download, unpack, run `./configure` `make -jN` where N is number of threads to use, e.g. `make -j8`
 * download, unpack and compile Eigen
-* to build SMASH: pull it from SMASH repository, cd into smash sub-directory, then run \
+* to build SMASH: pull it from SMASH repository, cd into smash sub-directory, checkout into commit `7a160d92` or `e4080d10` (versions compartible with the current smash-hadron-sampler)
+* then run \
   `mkdir build && cd build` \
   `cmake .. -DPythia_CONFIG_EXECUTABLE=../../pythia8303/bin/pythia8-config -DCMAKE_PREFIX_PATH=../../eigen-3.3.7`
 
