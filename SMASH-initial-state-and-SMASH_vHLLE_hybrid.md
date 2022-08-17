@@ -10,7 +10,8 @@ Make sure to checkout to the branch `schaefer/smash_interface`. Compile the code
 
 ## SMASH installation
 * PYTHIA 8.303 (**this exact version**): download, unpack, run `./configure` `make -jN` where N is number of threads to use, e.g. `make -j8`
-* download, unpack and compile Eigen
+* **UPD:** PYTHIA 8.307 is required by newer builds of SMASH, such as SMASH-2.2
+* download and unpack Eigen
 * to build SMASH: pull it from SMASH repository, cd into smash sub-directory, checkout into commit `7a160d92` or `e4080d10` (versions compartible with the current smash-hadron-sampler)
 * then run \
   `mkdir build && cd build` \
