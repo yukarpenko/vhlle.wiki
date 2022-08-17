@@ -13,6 +13,7 @@ Make sure to checkout to the branch `schaefer/smash_interface`. Compile the code
 * **UPD:** PYTHIA 8.307 is required by newer builds of SMASH, such as SMASH-2.2
 * download and unpack Eigen
 * to build SMASH: pull it from SMASH repository, cd into smash sub-directory, checkout into commit `7a160d92` or `e4080d10` (versions compartible with the current smash-hadron-sampler)
+* **UPD:** checkout into SMASH-2.2 tag with `git checkout SMASH-2.2`
 * then run \
   `mkdir build && cd build` \
   `cmake .. -DPythia_CONFIG_EXECUTABLE=../../pythia8303/bin/pythia8-config -DCMAKE_PREFIX_PATH=../../eigen-3.3.7`
